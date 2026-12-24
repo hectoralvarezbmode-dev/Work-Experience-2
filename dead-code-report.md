@@ -12,7 +12,7 @@ generated 2026-10-14T16:42:07Z
 
 | File | Lines | Result |
 | --- | ---: | --- |
-| `src/components/Modal.jsx` | 159 | no importers found |
+| `src/components/Modal.jsx` | 159 | no importers found | -removed
 | `src/components/SettingsPanel.jsx` | 153 | no importers found |
 | `src/components/StatTile.jsx` | 102 | no importers found |
 | `src/components/charts/TrendChart.jsx` | 142 | no importers found |
